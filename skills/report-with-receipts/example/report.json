@@ -1,0 +1,349 @@
+{
+  "title": "Orders rose {{orders_change}} in November, driven by creator videos",
+  "for": "Northpine Outdoor (made-up shop)",
+  "period": "1 to 30 November 2026",
+  "by": "Sample report",
+  "color": "#1f6f5c",
+  "currency": "$",
+  "data": {
+    "ads": "ads.csv"
+  },
+  "facts": {
+    "spend": {
+      "label": "Ad spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        }
+      },
+      "format": "money0"
+    },
+    "orders": {
+      "label": "Orders",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        }
+      }
+    },
+    "revenue": {
+      "label": "Revenue from ads",
+      "sum": "revenue",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        }
+      },
+      "format": "money0"
+    },
+    "orders_oct": {
+      "label": "Orders in October",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-10-01",
+          "to": "2026-10-31"
+        }
+      }
+    },
+    "revenue_oct": {
+      "label": "Revenue in October",
+      "sum": "revenue",
+      "where": {
+        "date": {
+          "from": "2026-10-01",
+          "to": "2026-10-31"
+        }
+      },
+      "format": "money0"
+    },
+    "spend_oct": {
+      "label": "Ad spend in October",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-10-01",
+          "to": "2026-10-31"
+        }
+      },
+      "format": "money0"
+    },
+    "orders_change": {
+      "label": "Change in orders",
+      "change": [
+        "orders",
+        "orders_oct"
+      ],
+      "format": "percent"
+    },
+    "revenue_change": {
+      "label": "Change in revenue",
+      "change": [
+        "revenue",
+        "revenue_oct"
+      ]
+    },
+    "spend_change": {
+      "label": "Change in spend",
+      "change": [
+        "spend",
+        "spend_oct"
+      ]
+    },
+    "cost_per_order": {
+      "label": "Cost per order",
+      "divide": [
+        "spend",
+        "orders"
+      ],
+      "format": "money"
+    },
+    "cost_per_order_oct": {
+      "label": "Cost per order in October",
+      "divide": [
+        "spend_oct",
+        "orders_oct"
+      ],
+      "format": "money"
+    },
+    "brand_spend": {
+      "label": "Brand search spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Brand search"
+      },
+      "format": "money0"
+    },
+    "brand_orders": {
+      "label": "Brand search",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Brand search"
+      }
+    },
+    "brand_cpo": {
+      "label": "Brand search",
+      "divide": [
+        "brand_spend",
+        "brand_orders"
+      ],
+      "format": "money"
+    },
+    "jackets_spend": {
+      "label": "Winter jackets spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Winter jackets"
+      },
+      "format": "money0"
+    },
+    "jackets_orders": {
+      "label": "Winter jackets",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Winter jackets"
+      }
+    },
+    "jackets_cpo": {
+      "label": "Winter jackets",
+      "divide": [
+        "jackets_spend",
+        "jackets_orders"
+      ],
+      "format": "money"
+    },
+    "retarget_spend": {
+      "label": "Retargeting spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Retargeting"
+      },
+      "format": "money0"
+    },
+    "retarget_orders": {
+      "label": "Retargeting",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Retargeting"
+      }
+    },
+    "retarget_cpo": {
+      "label": "Retargeting",
+      "divide": [
+        "retarget_spend",
+        "retarget_orders"
+      ],
+      "format": "money"
+    },
+    "creators_spend": {
+      "label": "Creator videos spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Creator videos"
+      },
+      "format": "money0"
+    },
+    "creators_orders": {
+      "label": "Creator videos",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Creator videos"
+      }
+    },
+    "creators_cpo": {
+      "label": "Creator videos",
+      "divide": [
+        "creators_spend",
+        "creators_orders"
+      ],
+      "format": "money"
+    },
+    "cold_spend": {
+      "label": "Cold interests spend",
+      "sum": "spend",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Cold interests"
+      },
+      "format": "money0"
+    },
+    "cold_orders": {
+      "label": "Cold interests",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "campaign": "Cold interests"
+      }
+    },
+    "cold_cpo": {
+      "label": "Cold interests",
+      "divide": [
+        "cold_spend",
+        "cold_orders"
+      ],
+      "format": "money"
+    },
+    "creators_orders_oct": {
+      "label": "Creator videos orders in October",
+      "sum": "orders",
+      "where": {
+        "date": {
+          "from": "2026-10-01",
+          "to": "2026-10-31"
+        },
+        "campaign": "Creator videos"
+      }
+    },
+    "orders_extra": {
+      "label": "Extra orders",
+      "minus": [
+        "orders",
+        "orders_oct"
+      ]
+    },
+    "creators_extra": {
+      "label": "Extra orders from creator videos",
+      "minus": [
+        "creators_orders",
+        "creators_orders_oct"
+      ]
+    }
+  },
+  "summary": "Ads brought in {{orders}} orders and {{revenue}} on {{spend}} of spend. Each order cost {{cost_per_order}}, against {{cost_per_order_oct}} in October.",
+  "sections": [
+    {
+      "title": "The month in four numbers",
+      "cards": [
+        "spend",
+        "orders",
+        "revenue",
+        "cost_per_order"
+      ],
+      "text": "Spend moved {{spend_change}} and revenue moved {{revenue_change}}."
+    },
+    {
+      "title": "Creator videos brought {{creators_extra}} of the {{orders_extra}} extra orders",
+      "text": "Creator videos brought {{creators_orders}} orders, up from {{creators_orders_oct}} in October. Brand search is still the cheapest way to win an order at {{brand_cpo}}, but it mostly reaches people who already know the shop.",
+      "bars": [
+        {
+          "title": "Orders by campaign",
+          "facts": [
+            "brand_orders",
+            "creators_orders",
+            "retarget_orders",
+            "jackets_orders",
+            "cold_orders"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cold interests is the leak",
+      "text": "It used {{cold_spend}} and brought {{cold_orders}} orders, so each one cost {{cold_cpo}}.",
+      "bars": [
+        {
+          "title": "Cost of one order, lower is better",
+          "facts": [
+            "cold_cpo",
+            "jackets_cpo",
+            "creators_cpo",
+            "retarget_cpo",
+            "brand_cpo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What to do in December",
+      "list": [
+        "Move the Cold interests budget of {{cold_spend}} into creator videos.",
+        "Make new creator videos before the current ones wear out.",
+        "Keep Brand search as it is. More budget will not find more people who already know the name."
+      ],
+      "note": "These orders are the ones the ad platforms claim. The shop's own order list may show fewer."
+    }
+  ]
+}

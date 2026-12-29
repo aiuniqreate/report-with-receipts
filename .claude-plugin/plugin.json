@@ -1,0 +1,11 @@
+{
+  "name": "report-with-receipts",
+  "displayName": "Report with receipts",
+  "version": "1.0.0",
+  "description": "Write client reports from CSV files where every number is worked out by a script and opens the exact rows behind it. Hand-typed figures stop the build.",
+  "author": { "name": "AIUNIQreate", "url": "https://github.com/aiuniqreate" },
+  "homepage": "https://github.com/aiuniqreate/report-with-receipts",
+  "repository": "https://github.com/aiuniqreate/report-with-receipts",
+  "license": "MIT",
+  "keywords": ["reports", "csv", "marketing", "analytics", "agency"]
+}

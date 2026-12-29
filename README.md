@@ -18,7 +18,7 @@ AI writes good reports and sometimes invents the numbers. Here, Claude writes th
 npx skills add aiuniqreate/report-with-receipts
 ```
 
-**By hand:** [download the zip](https://github.com/aiuniqreate/report-with-receipts/raw/main/report-with-receipts.zip), unzip it, and put the `report-with-receipts` folder in `~/.claude/skills/`.
+**By hand:** [download the zip](https://aiuniqreate.github.io/downloads/report-with-receipts.zip), unzip it, and put the `report-with-receipts` folder in `~/.claude/skills/`.
 
 **You also need** Python 3.9+. There is nothing else to install.
 
@@ -26,6 +26,14 @@ npx skills add aiuniqreate/report-with-receipts
 
 ```
 Use report-with-receipts on ads.csv. Monthly report for my client, November against October.
+```
+
+```
+Check orders.csv for duplicates and total rows, then write a one-page sales summary for my manager.
+```
+
+```
+Turn survey.csv into a report the client can check. No made-up numbers, and hide the email column.
 ```
 
 ## What happens when a number is made up
@@ -49,6 +57,12 @@ STOPPED: 2 problem(s). No report was written.
 - [`SKILL.md`](skills/report-with-receipts/SKILL.md): the reporting method
 - [`fields.md`](skills/report-with-receipts/references/fields.md): every option
 - [`receipts.py`](skills/report-with-receipts/scripts/receipts.py): one readable file, plus its [tests](skills/report-with-receipts/scripts/test_receipts.py)
+
+## What it runs and where your data goes
+
+Claude runs one Python script, `receipts.py`, on your computer. It reads the CSV files you name and writes one HTML report. The script sends nothing over the internet, installs nothing and keeps no copy of your data. Claude itself reads what the script prints, as in any Claude chat.
+
+**If something goes wrong:** the script says which line to fix and writes no report until it is fixed. Still stuck? [Open an issue](https://github.com/aiuniqreate/report-with-receipts/issues).
 
 ## Good to know
 

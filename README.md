@@ -8,6 +8,8 @@ AI writes good reports and sometimes invents the numbers. Here, Claude writes th
 
 ### [▶ Open the example report](https://aiuniqreate.github.io/report-with-receipts/skills/report-with-receipts/example/report.html)
 
+⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
+
 ## Install
 
 **Claude Code, one line:**
@@ -55,6 +57,16 @@ STOPPED: 2 problem(s). No report was written.
 - It reads CSV files. Export Excel or Sheets files as CSV first.
 - The example shop is made up.
 - It is an independent skill, not made or endorsed by Anthropic.
+
+## Used it? Give credit
+
+Post what you made and tag [@aiuniqreate](https://instagram.com/aiuniqreate). I love seeing them. Please add this line to your post or project:
+
+```
+Made with Report with receipts by AIUNIQreate: https://github.com/aiuniqreate/report-with-receipts
+```
+
+If you copy the code, the licence says you must keep the AIUNIQreate copyright notice. The AIUNIQreate name and logo are not free to use as your own.
 
 ## Licence
 

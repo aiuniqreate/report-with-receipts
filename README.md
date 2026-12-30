@@ -18,7 +18,7 @@ AI writes good reports and sometimes invents the numbers. Here, Claude writes th
 npx skills add aiuniqreate/report-with-receipts
 ```
 
-**By hand:** [download the zip](https://aiuniqreate.github.io/downloads/report-with-receipts.zip), unzip it, and put the `report-with-receipts` folder in `~/.claude/skills/`.
+**By hand:** copy the [`skills/report-with-receipts`](skills/report-with-receipts) folder from this repo into `~/.claude/skills/`.
 
 **You also need** Python 3.9+. There is nothing else to install.
 
@@ -90,4 +90,4 @@ If you copy the code, the licence says you must keep the AIUNIQreate copyright n
 
 More free kits: [@aiuniqreate on Instagram](https://instagram.com/aiuniqreate) · [all our skills](https://github.com/aiuniqreate/skills)
 
-Want this done for your brand, or a custom Claude skill for your team? [Start a project](https://aiuniqreate.apps.grok.bot/#brief).
+Want this done for your brand, or a custom Claude skill for your team? [Start a project](https://aiuniqreate.github.io/).
